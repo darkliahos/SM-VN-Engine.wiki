@@ -15,11 +15,14 @@ There is not many out there at the moment,
 Some ideas are: 
 
 - All state changes or reads must go through the state manager. 
-- Unless the its a purely asthetic change, PRs should have some unit tests especially if its the parsers.
+- Unless the its a purely aesthetic change, PRs should have some unit tests especially if its the parsers.
 - AI generated code is allowed however must be submitted by human and clearly explained.
 - Low quality PRs without description or explanation will be asked to elaborate, if there is no effort to improve the PR they will be closed after 30 days. 
 
  
-# New suggestions
+# The Future
 
+Depending on how the first milestone goes, I have a few ideas on what direction I want this engine to go however I am open to suggestions and if people want to contribute they are more than welcome to. I am not precious about the vision of where this goes, also this engine is fully open source, so grab the code create games publish them, if you want to push some cool changes it will be appreciated. 
+
+[Feature Roadmap](https://github.com/darkliahos/SM-VN-Engine/wiki/Feature-Roadmap)
 [Debated features](https://github.com/darkliahos/SM-VN-Engine/wiki/Debated-features)
